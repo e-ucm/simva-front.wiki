@@ -1,6 +1,6 @@
 # Data Dashboard
 
-For each Test within a Study, there are different Dashboards that represent real-time tracking data for its Activities. The following image shows an example of these Dashboards.
+For each session within a SIMLET, there are different dashboards that represent real-time tracking data for its activities. The following image shows an example of these dashboards.
 
 <img width="2500" height="750" alt="Simva Data Dashboard" src="https://github.com/user-attachments/assets/6d57c7cf-5e65-496e-944f-56cd6cdd4391" />
 
@@ -78,7 +78,7 @@ This means that in the backend the SIMVA server has received an xAPI trace with 
 ```
 
 ## Progress
-This represents the percentage of activity completion. Its value is between 0 and 100 both included. If the activity is not initialized yet, the progress default value is “- “, while if it is initialized but with no progress the progress value is “0%”. And if it is fully completed, the progress value is “100%”.
+This represents the percentage of activity completion. Its value is between 0 and 100 both included. If the activity is not initialized yet, the progress default value is “- “, while if it is initialized but with no progress the progress value is “0%”. If it is fully completed, the progress value is “100%”.
 This means that in the backend the SIMVA server has received an xAPI trace with the verb id:  “http://adlnet.gov/expapi/verbs/progressed", and also the result value scaled between 0 and 1 from the result label shown in the table:
 | Activity Type             | Result Label Displayed in xAPI Traces                                                                 |
 |--------------------------|-----------------------------------------------------------------------------------------------|
@@ -162,5 +162,5 @@ This means that in the backend the SIMVA server has received an xAPI trace with 
 | XAPI Verb Name          | XAPI Verb ID                                | Description                                                                 |
 |-------------------------|---------------------------------------------|-----------------------------------------------------------------------|
 | Initialized              | `http://adlnet.gov/exapi/verbs/initialized`  | Represents whether the participant has started the activity. Value is "true" or "false". Default is "false". |
-| Progress                | `http://adlnet.gov/exapi/verbs/progressed`   | Represents the percentage of activity completion (0-100%). Result value is scaled between 0 and 1.          |
+| Progress                | `http://adlnet.gov/exapi/verbs/progressed`   | Represents the percentage of activity completion [0-100%]. Result value is scaled between 0 and 1 both included.          |
 | Completed               | `http://adlnet.gov/exapi/verbs/completed`   | Represents whether the participant has completed the activity. Value is "true" or "false". Default is "false". |
