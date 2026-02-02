@@ -78,8 +78,8 @@ This means that in the backend the SIMVA server has received an xAPI trace with 
 ```
 
 ## Progress
-This represents the percentage of activity completion. Its value is between 0 and 100 both included. If the activity is not initialized yet, the progress default value is “- “, while if it is initialized but with no progress the progress value is “0%”. If it is fully completed, the progress value is “100%”.
-This means that in the backend the SIMVA server has received an xAPI trace with the verb id:  “http://adlnet.gov/expapi/verbs/progressed", and also the result value scaled between 0 and 1 from the result label shown in the table:
+This represents the percentage of activity completion. Its value is between 0% and 100% both included. If the activity is not initialized yet, the progress default value is “- “, while if it is initialized but with no progress the progress value is “0%”. If it is fully completed, the progress value is “100%”.
+This means that in the backend the SIMVA server has received an xAPI trace with the verb id:  “http://adlnet.gov/expapi/verbs/progressed", and also the result value scaled between 0 and 1 both included from the result label shown in the table:
 | Activity Type             | Result Label Displayed in xAPI Traces                                                                 |
 |--------------------------|-----------------------------------------------------------------------------------------------|
 | Game-play activity       | `result.extensions['https://w3id.org/xapi/seriousgames/extensions/progress']`                      |
@@ -162,5 +162,5 @@ This means that in the backend the SIMVA server has received an xAPI trace with 
 | XAPI Verb Name          | XAPI Verb ID                                | Description                                                                 |
 |-------------------------|---------------------------------------------|-----------------------------------------------------------------------|
 | Initialized              | `http://adlnet.gov/exapi/verbs/initialized`  | Represents whether the participant has started the activity. Value is "true" or "false". Default is "false". |
-| Progress                | `http://adlnet.gov/exapi/verbs/progressed`   | Represents the percentage of activity completion [0-100%]. Result value is scaled between 0 and 1 both included.          |
+| Progress                | `http://adlnet.gov/exapi/verbs/progressed`   | Represents the percentage of activity completion [0-100%]. Result value is scaled between 0 and 1 (both included).          |
 | Completed               | `http://adlnet.gov/exapi/verbs/completed`   | Represents whether the participant has completed the activity. Value is "true" or "false". Default is "false". |
